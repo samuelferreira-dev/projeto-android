@@ -16,9 +16,9 @@
     --core4: #1a5c37;
     --core5: #063d1e;
 
-    --fonte-padrao: Arial, Verdana, Helvetica, sans-serif;
+    --fonte-padrao: Arial, Helvetica, sans-serif;
     --fonte-destaque: 'Bebas Neue', cursive;
-    --fonte-android: 'Android', cursive;
+        --fonte-android: 'Android', cursive;
 }
 
 * {
@@ -59,7 +59,6 @@ header > p {
     padding-right: 10px;
     padding-left: 10px;
     margin: auto;
-    margin-bottom: 20px;
     text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.315);
 }
 
@@ -70,7 +69,7 @@ nav {
 }
 
 nav > a {
-    color: var(--core1);
+    color: white;
     padding: 10px;
     border-radius: 5px;
     text-decoration: none;
@@ -140,7 +139,6 @@ main a:hover {
 main img {
     width: 100%;
 }
-
 main img.pequena {
     max-width: 350px;
     display: block;
@@ -149,9 +147,9 @@ main img.pequena {
 
 div.video {
     background-color: var(--core5);
-    margin: 0px -20px 30px -20px;
+    margin-top: 0px -20px 30px -20px;
     padding: 20px;
-    padding-bottom: 55%;
+    padding-bottom: 58%;
     position: relative;
 }
 
@@ -166,14 +164,14 @@ div.video > iframe {
 aside {
     background-color: var(--core1);
     padding: 10px;
-    border-radius: 20px;
+    border-radius: 10px;
     box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.281);
 }
 
 aside > h3 {
     background-color: var(--core4);
     color: white;
-    padding: 10px;
+    padding: 5px;
     margin: -10px -10px 0px -10px;
     border-radius: 10px 10px 0px 0px;
 }
