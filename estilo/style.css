@@ -183,9 +183,12 @@ aside > h3 {
 }
 
 aside > ul {
-    list-style-type: '\2714\00A0\00A0';
-    list-style-position: inside;
+    list-style-type: none;
     columns: 2;
+}
+
+aside > ul > li::before {
+    content: '\2714\00A0\00A0';
 }
 
 footer {
