@@ -99,7 +99,7 @@ main h1 {
     color: var(--core5);
     font-family: var(--fonte-android);
     font-weight: normal;
-    font-size: 1.8;
+    font-size: 1.8em;
 }
 
 main h2 {
@@ -149,7 +149,7 @@ main img.pequena {
 
 div.video {
     background-color: var(--core5);
-    margin: 0px -20 30px -20px;
+    margin: 0px -20px 30px -20px;
     padding: 20px;
     padding-bottom: 55%;
     position: relative;
