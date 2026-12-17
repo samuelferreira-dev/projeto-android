@@ -71,7 +71,7 @@ nav {
 }
 
 nav > a {
-    color: var(--core1);
+    color: var(--cor1);
     padding: 10px;
     border-radius: 5px;
     text-decoration: none;
