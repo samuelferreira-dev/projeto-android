@@ -9,7 +9,7 @@
 }
 
 :root {
-    --cor0: #ebe5c5;
+    --cor0: #c5ebd6;
     --cor1: #83e1ad;
     --cor2: #3ddc84;
     --cor3: #2fa866;
@@ -75,7 +75,7 @@ nav > a {
     border-radius: 5px;
     text-decoration: none;
     font-weight: bold;
-    transition-duration: .5s;
+    transition-duration: 0.5s;
 }
 
 nav > a:hover {
@@ -152,7 +152,7 @@ div.video {
     margin: 0px -20px 30px -20px;
     padding: 20px;
     padding-bottom: 58%;
-    padding: relative;
+    position: relative;
 }
 
 div.video > iframe {
